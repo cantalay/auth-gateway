@@ -133,7 +133,7 @@ Açıkken:
 ## E-posta
 
 Gateway e-postaları (hoş geldin, doğrulama, parola sıfırlama, "parolan değişti") SMTP ile gider; şablonlar
-`src/main/resources/mail/messages_<dil>.properties` (TR/EN; yeni dil = aynı anahtarlarla yeni dosya), düz metin + basit
+`src/main/resources/mail/messages_<dil>.properties` (TR/EN/DE; yeni dil = aynı anahtarlarla yeni dosya), düz metin + basit
 HTML, tek eylem düğmesi. Dil: istekteki `locale` → kullanıcının `locale` özniteliği → realm'in `DEFAULTLOCALE`'u.
 Kayıtta gelen `locale`, realm'in dilleri arasındaysa kullanıcı özniteliği olarak yazılır.
 
