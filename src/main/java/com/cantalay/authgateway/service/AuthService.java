@@ -196,8 +196,8 @@ public class AuthService {
                     userId,
                     "Bearer " + token,
                     Map.of(
-                            "firstName", request.firstName(),
-                            "lastName", request.lastName()
+                            "firstName", request.firstName().strip(),
+                            "lastName", request.lastNameOrEmpty()
                     )
             );
         } catch (FeignException.Forbidden e) {
